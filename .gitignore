@@ -1,0 +1,34 @@
+﻿# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Data files
+data/
+*.log
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+infrastructure/docker/s3-config.json
+
+infrastructure/docker/s3-config.json
+
+# Generated synthetic data
+output/
+
+# Downloaded Synthea executable
+tools/synthea/*.jar
+
+# Temporary release metadata
+synthea-release.json

@@ -1,0 +1,35 @@
+﻿services:
+  postgres:
+    image: postgres:17
+    container_name: openhealth-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  object-storage:
+    image: chrislusf/seaweedfs:latest
+    container_name: openhealth-object-storage
+    restart: unless-stopped
+    environment:
+      AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+      S3_BUCKET: openhealth-raw
+    ports:
+      - "127.0.0.1:8333:8333"
+    volumes:
+      - object_storage_data:/data
+
+volumes:
+  postgres_data:
+  object_storage_data:
