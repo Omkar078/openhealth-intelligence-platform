@@ -20,16 +20,18 @@ def check_invalid_patient_references():
     with engine.connect() as connection:
         results = connection.execute(query).fetchall()
 
+    failed_records = len(results)
+    status = "PASS" if failed_records == 0 else "FAIL"
+
     print("\nINVALID PATIENT REFERENCE CHECK")
     print("--------------------------------")
+    print(f"{status}: {failed_records} invalid patient references found.")
 
-    if not results:
-        print("PASS: No invalid patient references found.")
-    else:
-        print(f"FAIL: Found {len(results)} invalid patient references.")
-
-        for row in results[:20]:
-            print(row)
+    return {
+        "name": "Invalid Patient Reference Check",
+        "status": status,
+        "failed_records": failed_records
+    }
 
 
 if __name__ == "__main__":

@@ -19,16 +19,18 @@ def check_missing_identifiers():
     with engine.connect() as connection:
         results = connection.execute(query).fetchall()
 
+    failed_records = len(results)
+    status = "PASS" if failed_records == 0 else "FAIL"
+
     print("\nMISSING IDENTIFIER CHECK")
     print("------------------------")
+    print(f"{status}: {failed_records} resources with missing identifiers.")
 
-    if not results:
-        print("PASS: All resources have resourceType and id.")
-    else:
-        print(f"FAIL: Found {len(results)} resources with missing identifiers.")
-
-        for row in results[:20]:
-            print(row)
+    return {
+        "name": "Missing Identifier Check",
+        "status": status,
+        "failed_records": failed_records
+    }
 
 
 if __name__ == "__main__":

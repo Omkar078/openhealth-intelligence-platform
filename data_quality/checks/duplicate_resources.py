@@ -15,23 +15,24 @@ def check_duplicate_resources():
             bundle_id,
             resource_type,
             resource_id
-        HAVING COUNT(*) > 1
-        ORDER BY duplicate_count DESC;
+        HAVING COUNT(*) > 1;
     """)
 
     with engine.connect() as connection:
         results = connection.execute(query).fetchall()
 
+    failed_records = len(results)
+    status = "PASS" if failed_records == 0 else "FAIL"
+
     print("\nDUPLICATE FHIR RESOURCE CHECK")
     print("-----------------------------")
+    print(f"{status}: {failed_records} duplicate groups found.")
 
-    if not results:
-        print("PASS: No duplicate resources found.")
-    else:
-        print(f"FAIL: Found {len(results)} duplicate groups.")
-
-        for row in results:
-            print(row)
+    return {
+        "name": "Duplicate Resource Check",
+        "status": status,
+        "failed_records": failed_records
+    }
 
 
 if __name__ == "__main__":

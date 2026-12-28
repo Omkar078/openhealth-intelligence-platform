@@ -1,0 +1,180 @@
+{
+    "project": "OpenHealth Intelligence Platform",
+    "generated_at": "2026-12-28T15:00:43.601728+00:00",
+    "overall_status": "PASS",
+    "total_checks": 7,
+    "passed_checks": 7,
+    "failed_checks": 0,
+    "dataset_profile": {
+        "name": "FHIR Resource Profiling",
+        "status": "INFO",
+        "total_resources": 180193,
+        "total_patients": 115,
+        "distinct_resource_types": 24,
+        "resource_breakdown": [
+            {
+                "resource_type": "Observation",
+                "count": 67023,
+                "percentage": 37.2
+            },
+            {
+                "resource_type": "Procedure",
+                "count": 20658,
+                "percentage": 11.46
+            },
+            {
+                "resource_type": "Claim",
+                "count": 16275,
+                "percentage": 9.03
+            },
+            {
+                "resource_type": "ExplanationOfBenefit",
+                "count": 16275,
+                "percentage": 9.03
+            },
+            {
+                "resource_type": "DiagnosticReport",
+                "count": 16014,
+                "percentage": 8.89
+            },
+            {
+                "resource_type": "DocumentReference",
+                "count": 8746,
+                "percentage": 4.85
+            },
+            {
+                "resource_type": "Encounter",
+                "count": 8746,
+                "percentage": 4.85
+            },
+            {
+                "resource_type": "MedicationRequest",
+                "count": 7529,
+                "percentage": 4.18
+            },
+            {
+                "resource_type": "Condition",
+                "count": 4347,
+                "percentage": 2.41
+            },
+            {
+                "resource_type": "MedicationAdministration",
+                "count": 3199,
+                "percentage": 1.78
+            },
+            {
+                "resource_type": "Medication",
+                "count": 3199,
+                "percentage": 1.78
+            },
+            {
+                "resource_type": "SupplyDelivery",
+                "count": 3075,
+                "percentage": 1.71
+            },
+            {
+                "resource_type": "Immunization",
+                "count": 1595,
+                "percentage": 0.89
+            },
+            {
+                "resource_type": "Device",
+                "count": 679,
+                "percentage": 0.38
+            },
+            {
+                "resource_type": "ImagingStudy",
+                "count": 561,
+                "percentage": 0.31
+            },
+            {
+                "resource_type": "CarePlan",
+                "count": 416,
+                "percentage": 0.23
+            },
+            {
+                "resource_type": "CareTeam",
+                "count": 416,
+                "percentage": 0.23
+            },
+            {
+                "resource_type": "Location",
+                "count": 275,
+                "percentage": 0.15
+            },
+            {
+                "resource_type": "Practitioner",
+                "count": 274,
+                "percentage": 0.15
+            },
+            {
+                "resource_type": "PractitionerRole",
+                "count": 274,
+                "percentage": 0.15
+            },
+            {
+                "resource_type": "Organization",
+                "count": 274,
+                "percentage": 0.15
+            },
+            {
+                "resource_type": "Patient",
+                "count": 115,
+                "percentage": 0.06
+            },
+            {
+                "resource_type": "Provenance",
+                "count": 115,
+                "percentage": 0.06
+            },
+            {
+                "resource_type": "AllergyIntolerance",
+                "count": 113,
+                "percentage": 0.06
+            }
+        ]
+    },
+    "checks": [
+        {
+            "name": "Duplicate Resource Check",
+            "status": "PASS",
+            "failed_records": 0
+        },
+        {
+            "name": "Missing Identifier Check",
+            "status": "PASS",
+            "failed_records": 0
+        },
+        {
+            "name": "Invalid Patient Reference Check",
+            "status": "PASS",
+            "failed_records": 0
+        },
+        {
+            "name": "FHIR Bundle Reconciliation",
+            "status": "PASS",
+            "total_bundles": 117,
+            "failed_records": 0
+        },
+        {
+            "name": "FHIR JSONB Consistency",
+            "status": "PASS",
+            "failed_records": 0
+        },
+        {
+            "name": "UUID Reference Validation",
+            "status": "PASS",
+            "total_references": 953819,
+            "resolved_references": 953819,
+            "unresolved_references": 0
+        },
+        {
+            "name": "Identifier Reference Validation",
+            "status": "PASS",
+            "total_references": 195119,
+            "resolved_references": 195119,
+            "unresolved_references": 0,
+            "malformed_references": 0
+        }
+    ]
+}

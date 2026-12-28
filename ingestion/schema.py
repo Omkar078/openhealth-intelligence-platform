@@ -1,3 +1,4 @@
+
 from sqlalchemy import text
 
 from ingestion.database import engine
@@ -39,9 +40,27 @@ CREATE_TABLES = [
 ]
 
 
+# Database migrations for existing installations
+ALTER_TABLES = [
+    """
+    ALTER TABLE fhir_resources
+    ADD COLUMN IF NOT EXISTS full_url TEXT;
+    """,
+    """
+    CREATE INDEX IF NOT EXISTS idx_fhir_resources_full_url
+    ON fhir_resources(bundle_id, full_url);
+    """
+]
+
+
 def create_schema():
     with engine.begin() as connection:
+        # Create tables and indexes
         for statement in CREATE_TABLES:
+            connection.execute(text(statement))
+
+        # Apply migrations
+        for statement in ALTER_TABLES:
             connection.execute(text(statement))
 
     print("FHIR database schema created successfully.")

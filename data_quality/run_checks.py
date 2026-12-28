@@ -1,0 +1,79 @@
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+from data_quality.checks.duplicate_resources import check_duplicate_resources
+from data_quality.checks.missing_identifiers import check_missing_identifiers
+from data_quality.checks.invalid_patient_references import check_invalid_patient_references
+from data_quality.checks.resource_profiling import profile_fhir_resources
+from data_quality.checks.bundle_reconciliation import check_bundle_reconciliation
+from data_quality.checks.jsonb_consistency import check_jsonb_consistency
+from data_quality.checks.uuid_reference_validation import check_uuid_references
+from data_quality.checks.identifier_reference_validation import validate_identifier_references
+
+
+REPORT_DIRECTORY = Path("data_quality/reports")
+
+
+def run_all_checks():
+    print("\n" + "=" * 60)
+    print("OPENHEALTH INTELLIGENCE PLATFORM")
+    print("FHIR DATA QUALITY REPORT")
+    print("=" * 60)
+
+    checks = [
+        check_duplicate_resources,
+        check_missing_identifiers,
+        check_invalid_patient_references,
+        check_bundle_reconciliation,
+        check_jsonb_consistency,
+        check_uuid_references,
+        validate_identifier_references,
+    ]
+
+    check_results = []
+
+    for check_function in checks:
+        result = check_function()
+        check_results.append(result)
+
+    profiling_result = profile_fhir_resources()
+
+    failed_checks = sum(
+        result["status"] == "FAIL"
+        for result in check_results
+    )
+
+    report = {
+        "project": "OpenHealth Intelligence Platform",
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "overall_status": "PASS" if failed_checks == 0 else "FAIL",
+        "total_checks": len(check_results),
+        "passed_checks": sum(
+            result["status"] == "PASS"
+            for result in check_results
+        ),
+        "failed_checks": failed_checks,
+        "dataset_profile": profiling_result,
+        "checks": check_results,
+    }
+
+    REPORT_DIRECTORY.mkdir(parents=True, exist_ok=True)
+
+    report_path = REPORT_DIRECTORY / "fhir_quality_report.json"
+
+    with report_path.open("w", encoding="utf-8") as file:
+        json.dump(report, file, indent=4)
+
+    print("\n" + "=" * 60)
+    print("DATA QUALITY SUMMARY")
+    print("=" * 60)
+    print(f"Overall status: {report['overall_status']}")
+    print(f"Total checks: {report['total_checks']}")
+    print(f"Passed: {report['passed_checks']}")
+    print(f"Failed: {report['failed_checks']}")
+    print(f"Report saved to: {report_path}")
+
+
+if __name__ == "__main__":
+    run_all_checks()
