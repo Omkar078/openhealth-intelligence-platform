@@ -1,3 +1,4 @@
+
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -10,12 +11,20 @@ from data_quality.checks.bundle_reconciliation import check_bundle_reconciliatio
 from data_quality.checks.jsonb_consistency import check_jsonb_consistency
 from data_quality.checks.uuid_reference_validation import check_uuid_references
 from data_quality.checks.identifier_reference_validation import validate_identifier_references
+from data_quality.checks.procedure_staging_validation import validate_procedure_staging
+from data_quality.checks.diagnostic_report_staging_validation import (
+    validate_diagnostic_report_staging,
+)
+from data_quality.checks.allergy_intolerance_staging_validation import (
+    validate_allergy_intolerance_staging,
+)
 
 
 REPORT_DIRECTORY = Path("data_quality/reports")
 
 
 def run_all_checks():
+
     print("\n" + "=" * 60)
     print("OPENHEALTH INTELLIGENCE PLATFORM")
     print("FHIR DATA QUALITY REPORT")
@@ -29,6 +38,9 @@ def run_all_checks():
         check_jsonb_consistency,
         check_uuid_references,
         validate_identifier_references,
+        validate_procedure_staging,
+        validate_diagnostic_report_staging,
+        validate_allergy_intolerance_staging,
     ]
 
     check_results = []

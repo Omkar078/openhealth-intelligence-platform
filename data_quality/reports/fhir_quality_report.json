@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-28T15:00:43.601728+00:00",
+    "generated_at": "2026-12-29T16:32:56.808350+00:00",
     "overall_status": "PASS",
-    "total_checks": 7,
-    "passed_checks": 7,
+    "total_checks": 10,
+    "passed_checks": 10,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -175,6 +175,45 @@
             "resolved_references": 195119,
             "unresolved_references": 0,
             "malformed_references": 0
+        },
+        {
+            "check_name": "procedure_staging_validation",
+            "status": "PASS",
+            "source_records": 20658,
+            "staged_records": 20658,
+            "missing_procedure_ids": 0,
+            "missing_patient_references": 0,
+            "missing_encounter_references": 0,
+            "missing_procedure_codes": 0,
+            "missing_procedure_displays": 0,
+            "missing_coding_systems": 0,
+            "duplicate_procedure_ids": 0,
+            "missing_start_dates": 0,
+            "missing_end_dates": 0,
+            "invalid_date_ranges": 0,
+            "records_without_reason_codes": 18470
+        },
+        {
+            "check_name": "diagnostic_report_staging_validation",
+            "status": "PASS",
+            "source_reports": 16014,
+            "staged_reports": 16014,
+            "source_codings": 24760,
+            "staged_codings": 24760,
+            "source_results": 45237,
+            "staged_results": 45237,
+            "passed": true
+        },
+        {
+            "check_name": "allergy_intolerance_staging_validation",
+            "status": "PASS",
+            "source_records": 113,
+            "staged_records": 113,
+            "source_reactions": 109,
+            "staged_reactions": 109,
+            "source_manifestations": 109,
+            "staged_manifestations": 109,
+            "passed": true
         }
     ]
 }
