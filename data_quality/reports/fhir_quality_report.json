@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-30T08:12:18.379442+00:00",
+    "generated_at": "2026-12-30T08:26:52.612310+00:00",
     "overall_status": "PASS",
-    "total_checks": 12,
-    "passed_checks": 12,
+    "total_checks": 13,
+    "passed_checks": 13,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -230,6 +230,14 @@
             "source_records": 3199,
             "staged_records": 3199,
             "unresolved_medication_references": 0,
+            "failed_checks": [],
+            "passed": true
+        },
+        {
+            "check_name": "medication_administration_staging_validation",
+            "status": "PASS",
+            "source_records": 3199,
+            "staged_records": 3199,
             "failed_checks": [],
             "passed": true
         }
