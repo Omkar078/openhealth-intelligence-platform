@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-29T16:32:56.808350+00:00",
+    "generated_at": "2026-12-30T06:57:00.164391+00:00",
     "overall_status": "PASS",
-    "total_checks": 10,
-    "passed_checks": 10,
+    "total_checks": 11,
+    "passed_checks": 11,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -213,6 +213,15 @@
             "staged_reactions": 109,
             "source_manifestations": 109,
             "staged_manifestations": 109,
+            "passed": true
+        },
+        {
+            "check_name": "immunization_staging_validation",
+            "status": "PASS",
+            "source_records": 1595,
+            "staged_records": 1595,
+            "invalid_source_links": 0,
+            "inconsistent_resources": 0,
             "passed": true
         }
     ]
