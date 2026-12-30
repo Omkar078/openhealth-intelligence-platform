@@ -11,6 +11,7 @@ from data_quality.checks.bundle_reconciliation import check_bundle_reconciliatio
 from data_quality.checks.jsonb_consistency import check_jsonb_consistency
 from data_quality.checks.uuid_reference_validation import check_uuid_references
 from data_quality.checks.identifier_reference_validation import validate_identifier_references
+
 from data_quality.checks.procedure_staging_validation import validate_procedure_staging
 from data_quality.checks.diagnostic_report_staging_validation import (
     validate_diagnostic_report_staging,
@@ -41,6 +42,9 @@ from data_quality.checks.care_plan_staging_validation import (
 )
 from data_quality.checks.care_team_staging_validation import (
     run_care_team_staging_validation,
+)
+from data_quality.checks.location_staging_validation import (
+    run_location_staging_validation,
 )
 
 
@@ -73,6 +77,7 @@ def run_all_checks():
         validate_imaging_study_staging,
         run_care_plan_staging_validation,
         run_care_team_staging_validation,
+        run_location_staging_validation,
     ]
 
     check_results = []
@@ -117,6 +122,8 @@ def run_all_checks():
     print(f"Passed: {report['passed_checks']}")
     print(f"Failed: {report['failed_checks']}")
     print(f"Report saved to: {report_path}")
+
+    return report
 
 
 if __name__ == "__main__":
