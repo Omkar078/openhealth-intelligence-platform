@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-30T08:56:53.879746+00:00",
+    "generated_at": "2026-12-30T09:05:56.567264+00:00",
     "overall_status": "PASS",
-    "total_checks": 15,
-    "passed_checks": 15,
+    "total_checks": 16,
+    "passed_checks": 16,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -257,6 +257,11 @@
             "expired_devices": 65,
             "failed_checks": [],
             "passed": true
+        },
+        {
+            "check": "imaging_study_staging_validation",
+            "status": "PASS",
+            "errors": []
         }
     ]
 }
