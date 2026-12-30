@@ -36,6 +36,9 @@ from data_quality.checks.device_staging_validation import (
 from data_quality.checks.imaging_study_staging_validation import (
     validate_imaging_study_staging,
 )
+from data_quality.checks.care_plan_staging_validation import (
+    run_care_plan_staging_validation,
+)
 
 
 REPORT_DIRECTORY = Path("data_quality/reports")
@@ -65,6 +68,7 @@ def run_all_checks():
         validate_supply_delivery_staging,
         run_device_staging_validation,
         validate_imaging_study_staging,
+        run_care_plan_staging_validation,
     ]
 
     check_results = []
