@@ -21,6 +21,9 @@ from data_quality.checks.allergy_intolerance_staging_validation import (
 from data_quality.checks.immunization_staging_validation import (
     validate_immunization_staging,
 )
+from data_quality.checks.medication_staging_validation import (
+    validate_medication_staging,
+)
 
 
 REPORT_DIRECTORY = Path("data_quality/reports")
@@ -45,6 +48,7 @@ def run_all_checks():
         validate_diagnostic_report_staging,
         validate_allergy_intolerance_staging,
         validate_immunization_staging,
+        validate_medication_staging,
     ]
 
     check_results = []
