@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-30T08:26:52.612310+00:00",
+    "generated_at": "2026-12-30T08:41:38.307371+00:00",
     "overall_status": "PASS",
-    "total_checks": 13,
-    "passed_checks": 13,
+    "total_checks": 14,
+    "passed_checks": 14,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -238,6 +238,14 @@
             "status": "PASS",
             "source_records": 3199,
             "staged_records": 3199,
+            "failed_checks": [],
+            "passed": true
+        },
+        {
+            "check_name": "supply_delivery_staging_validation",
+            "status": "PASS",
+            "source_records": 3075,
+            "staged_records": 3075,
             "failed_checks": [],
             "passed": true
         }
