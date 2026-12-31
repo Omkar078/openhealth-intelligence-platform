@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-31T11:38:40.092358+00:00",
+    "generated_at": "2026-12-31T11:54:02.560560+00:00",
     "overall_status": "PASS",
-    "total_checks": 20,
-    "passed_checks": 20,
+    "total_checks": 21,
+    "passed_checks": 21,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -301,6 +301,12 @@
                 "invalid_telecom_extensions": false,
                 "unexpected_gender_values": false
             }
+        },
+        {
+            "status": "PASS",
+            "total_checks": 22,
+            "passed": 22,
+            "failed": 0
         }
     ]
 }
