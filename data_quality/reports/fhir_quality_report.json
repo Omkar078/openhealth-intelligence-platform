@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-31T13:36:30.489815+00:00",
+    "generated_at": "2026-12-31T14:43:09.824765+00:00",
     "overall_status": "PASS",
-    "total_checks": 23,
-    "passed_checks": 23,
+    "total_checks": 24,
+    "passed_checks": 24,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -443,6 +443,357 @@
             "passed": 37,
             "failed": 0,
             "errors": 0
+        },
+        {
+            "resource_type": "ExplanationOfBenefit",
+            "status": "PASS",
+            "total_checks": 57,
+            "passed": 57,
+            "failed": 0,
+            "checks": [
+                {
+                    "check": "Source and staged EOB count",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Missing staged EOB records",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Extra staged EOB records",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Duplicate EOB IDs",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Duplicate source resource IDs",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Missing required EOB fields",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Invalid source JSON objects",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Incorrect source resource type",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "EOB status validation",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "EOB use validation",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "EOB identifier count",
+                    "status": "PASS",
+                    "actual": 32550,
+                    "expected": 32550
+                },
+                {
+                    "check": "EOB records without identifiers",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "EOB type coding count",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Invalid EOB type codings",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Care team record count",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Care team role coding count",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Care team records without provider",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Diagnosis source reconciliation",
+                    "status": "PASS",
+                    "actual": 4347,
+                    "expected": 4347
+                },
+                {
+                    "check": "Diagnosis type coding count",
+                    "status": "PASS",
+                    "actual": 4347,
+                    "expected": 4347
+                },
+                {
+                    "check": "Item source reconciliation",
+                    "status": "PASS",
+                    "actual": 53897,
+                    "expected": 53897
+                },
+                {
+                    "check": "Item category coding count",
+                    "status": "PASS",
+                    "actual": 53897,
+                    "expected": 53897
+                },
+                {
+                    "check": "Item product coding count",
+                    "status": "PASS",
+                    "actual": 53897,
+                    "expected": 53897
+                },
+                {
+                    "check": "Item location coding count",
+                    "status": "PASS",
+                    "actual": 53897,
+                    "expected": 53897
+                },
+                {
+                    "check": "Item encounter source reconciliation",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Information sequence reconciliation",
+                    "status": "PASS",
+                    "actual": 12617,
+                    "expected": 12617
+                },
+                {
+                    "check": "Diagnosis sequence reconciliation",
+                    "status": "PASS",
+                    "actual": 4347,
+                    "expected": 4347
+                },
+                {
+                    "check": "Adjudication source reconciliation",
+                    "status": "PASS",
+                    "actual": 252126,
+                    "expected": 252126
+                },
+                {
+                    "check": "Adjudication category coding count",
+                    "status": "PASS",
+                    "actual": 252126,
+                    "expected": 252126
+                },
+                {
+                    "check": "Adjudication amount completeness",
+                    "status": "PASS",
+                    "actual": 210105,
+                    "expected": 210105
+                },
+                {
+                    "check": "Invalid adjudication currency",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Total source reconciliation",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Total category coding count",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Invalid total currency",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Insurance source reconciliation",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Contained resource source reconciliation",
+                    "status": "PASS",
+                    "actual": 32550,
+                    "expected": 32550
+                },
+                {
+                    "check": "Invalid contained resource JSON",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Payment amount source reconciliation",
+                    "status": "PASS",
+                    "actual": 16275,
+                    "expected": 16275
+                },
+                {
+                    "check": "Invalid payment currency",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Identifier to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Type coding to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Care team to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Role coding to care team",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Diagnosis to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Diagnosis coding to diagnosis",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Item to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Item category coding to item",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Item product coding to item",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Item location coding to item",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Encounter to item",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Information sequence to item",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Diagnosis sequence to item",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Adjudication to item",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Adjudication coding to adjudication",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Total to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Total coding to total",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Insurance to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "check": "Orphan check: Contained resource to EOB",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                }
+            ]
         }
     ]
 }
