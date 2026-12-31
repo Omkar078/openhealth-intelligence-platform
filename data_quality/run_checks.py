@@ -46,6 +46,9 @@ from data_quality.checks.care_team_staging_validation import (
 from data_quality.checks.location_staging_validation import (
     run_location_staging_validation,
 )
+from data_quality.checks.practitioner_staging_validation import (
+    run_practitioner_staging_validation,
+)
 
 
 REPORT_DIRECTORY = Path("data_quality/reports")
@@ -78,6 +81,7 @@ def run_all_checks():
         run_care_plan_staging_validation,
         run_care_team_staging_validation,
         run_location_staging_validation,
+        run_practitioner_staging_validation,
     ]
 
     check_results = []

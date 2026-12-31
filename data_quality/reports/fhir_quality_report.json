@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-30T18:36:03.989003+00:00",
+    "generated_at": "2026-12-31T11:38:40.092358+00:00",
     "overall_status": "PASS",
-    "total_checks": 19,
-    "passed_checks": 19,
+    "total_checks": 20,
+    "passed_checks": 20,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -275,6 +275,32 @@
             "check": "location_staging_validation",
             "status": "PASS",
             "errors": []
+        },
+        {
+            "check_name": "Practitioner staging validation",
+            "status": "PASS",
+            "total_errors": 0,
+            "errors": {
+                "practitioner_count_mismatch": false,
+                "missing_ids": false,
+                "missing_active": false,
+                "missing_gender": false,
+                "missing_resources": false,
+                "duplicate_practitioner_ids": false,
+                "invalid_source_links": false,
+                "raw_resource_mismatches": false,
+                "parent_field_mismatches": false,
+                "names_count_mismatch": false,
+                "addresses_count_mismatch": false,
+                "telecom_count_mismatch": false,
+                "identifiers_count_mismatch": false,
+                "extensions_count_mismatch": false,
+                "telecom_extension_count_mismatch": false,
+                "duplicate_npi_values": false,
+                "invalid_child_relationships": false,
+                "invalid_telecom_extensions": false,
+                "unexpected_gender_values": false
+            }
         }
     ]
 }
