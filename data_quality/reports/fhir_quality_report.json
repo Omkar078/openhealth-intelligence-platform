@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-31T11:54:02.560560+00:00",
+    "generated_at": "2026-12-31T12:16:00.833396+00:00",
     "overall_status": "PASS",
-    "total_checks": 21,
-    "passed_checks": 21,
+    "total_checks": 22,
+    "passed_checks": 22,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -307,6 +307,135 @@
             "total_checks": 22,
             "passed": 22,
             "failed": 0
+        },
+        {
+            "check": "Organization Staging Validation",
+            "status": "PASS",
+            "total_checks": 24,
+            "passed": 24,
+            "failed": 0,
+            "details": [
+                {
+                    "check": "Organization source-to-staging count",
+                    "status": "PASS",
+                    "details": "Source: 274, Staged: 274"
+                },
+                {
+                    "check": "Missing organization IDs",
+                    "status": "PASS",
+                    "details": "Missing IDs: 0"
+                },
+                {
+                    "check": "Duplicate organization IDs",
+                    "status": "PASS",
+                    "details": "Duplicate groups: 0"
+                },
+                {
+                    "check": "Missing source resource IDs",
+                    "status": "PASS",
+                    "details": "Missing source IDs: 0"
+                },
+                {
+                    "check": "Missing organization names",
+                    "status": "PASS",
+                    "details": "Missing names: 0"
+                },
+                {
+                    "check": "Organization active status",
+                    "status": "PASS",
+                    "details": "Non-active or missing records: 0"
+                },
+                {
+                    "check": "Identifier count reconciliation",
+                    "status": "PASS",
+                    "details": "Source: 274, Staged: 274"
+                },
+                {
+                    "check": "Missing identifier systems",
+                    "status": "PASS",
+                    "details": "Missing systems: 0"
+                },
+                {
+                    "check": "Missing identifier values",
+                    "status": "PASS",
+                    "details": "Missing values: 0"
+                },
+                {
+                    "check": "Duplicate organization identifier combinations",
+                    "status": "PASS",
+                    "details": "Duplicate combinations: 0"
+                },
+                {
+                    "check": "Type coding count reconciliation",
+                    "status": "PASS",
+                    "details": "Source: 274, Staged: 274"
+                },
+                {
+                    "check": "Missing type coding systems",
+                    "status": "PASS",
+                    "details": "Missing systems: 0"
+                },
+                {
+                    "check": "Missing type coding codes",
+                    "status": "PASS",
+                    "details": "Missing codes: 0"
+                },
+                {
+                    "check": "Address count reconciliation",
+                    "status": "PASS",
+                    "details": "Source: 274, Staged: 274"
+                },
+                {
+                    "check": "Address required fields",
+                    "status": "PASS",
+                    "details": "Addresses with missing fields: 0"
+                },
+                {
+                    "check": "Telecom count reconciliation",
+                    "status": "PASS",
+                    "details": "Source: 274, Staged: 274"
+                },
+                {
+                    "check": "Telecom system and value completeness",
+                    "status": "PASS",
+                    "details": "Invalid telecom entries: 0"
+                },
+                {
+                    "check": "Extension count reconciliation",
+                    "status": "PASS",
+                    "details": "Source: 1156, Staged: 1156"
+                },
+                {
+                    "check": "Missing extension URLs",
+                    "status": "PASS",
+                    "details": "Missing URLs: 0"
+                },
+                {
+                    "check": "Extension integer value completeness",
+                    "status": "PASS",
+                    "details": "Invalid extension values: 0"
+                },
+                {
+                    "check": "Extension distribution",
+                    "status": "PASS",
+                    "details": "Expected: {'utilization-encounters-extension': 274, 'utilization-procedures-extension': 274, 'utilization-labs-extension': 274, 'utilization-prescriptions-extension': 274, 'bed-count-extension': 60}, Actual: {'bed-count-extension': 60, 'utilization-encounters-extension': 274, 'utilization-labs-extension': 274, 'utilization-prescriptions-extension': 274, 'utilization-procedures-extension': 274}"
+                },
+                {
+                    "check": "Organization parent-child relationships",
+                    "status": "PASS",
+                    "details": "Orphan counts: {'stg_organization_identifiers': 0, 'stg_organization_type_codings': 0, 'stg_organization_addresses': 0, 'stg_organization_telecom': 0, 'stg_organization_extensions': 0}"
+                },
+                {
+                    "check": "Original FHIR resource consistency",
+                    "status": "PASS",
+                    "details": "Mismatched records: 0"
+                },
+                {
+                    "check": "Duplicate source resource mappings",
+                    "status": "PASS",
+                    "details": "Duplicate mappings: 0"
+                }
+            ]
         }
     ]
 }

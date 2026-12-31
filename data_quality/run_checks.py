@@ -52,6 +52,9 @@ from data_quality.checks.practitioner_staging_validation import (
 from data_quality.checks.practitioner_role_staging_validation import (
     validate_practitioner_role_staging,
 )
+from data_quality.checks.organization_staging_validation import (
+    organization_staging_validation,
+)
 
 REPORT_DIRECTORY = Path("data_quality/reports")
 
@@ -85,6 +88,7 @@ def run_all_checks():
         run_location_staging_validation,
         run_practitioner_staging_validation,
         validate_practitioner_role_staging,
+        organization_staging_validation,
     ]
 
     check_results = []
@@ -100,15 +104,17 @@ def run_all_checks():
         for result in check_results
     )
 
+    passed_checks = sum(
+        result["status"] == "PASS"
+        for result in check_results
+    )
+
     report = {
         "project": "OpenHealth Intelligence Platform",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "overall_status": "PASS" if failed_checks == 0 else "FAIL",
         "total_checks": len(check_results),
-        "passed_checks": sum(
-            result["status"] == "PASS"
-            for result in check_results
-        ),
+        "passed_checks": passed_checks,
         "failed_checks": failed_checks,
         "dataset_profile": profiling_result,
         "checks": check_results,
