@@ -61,6 +61,12 @@ from data_quality.checks.claim_staging_validation import (
 from data_quality.checks.eob_staging_validation import (
     check_eob_staging_validation,
 )
+from data_quality.checks.document_reference_staging_validation import (
+    validate_document_reference_staging,
+)
+from data_quality.checks.provenance_staging_validation import (
+    validate_provenance_staging,
+)
 
 
 REPORT_DIRECTORY = Path("data_quality/reports")
@@ -98,6 +104,8 @@ def run_all_checks():
         organization_staging_validation,
         validate_claim_staging,
         check_eob_staging_validation,
+        validate_document_reference_staging,
+        validate_provenance_staging,
     ]
 
     check_results = []

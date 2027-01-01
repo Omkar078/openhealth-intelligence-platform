@@ -1,9 +1,9 @@
 {
     "project": "OpenHealth Intelligence Platform",
-    "generated_at": "2026-12-31T14:43:09.824765+00:00",
+    "generated_at": "2027-01-01T09:28:52.869886+00:00",
     "overall_status": "PASS",
-    "total_checks": 24,
-    "passed_checks": 24,
+    "total_checks": 26,
+    "passed_checks": 26,
     "failed_checks": 0,
     "dataset_profile": {
         "name": "FHIR Resource Profiling",
@@ -792,6 +792,444 @@
                     "status": "PASS",
                     "actual": 0,
                     "expected": 0
+                }
+            ]
+        },
+        {
+            "validator": "document_reference_staging_validation",
+            "status": "PASS",
+            "total_checks": 39,
+            "passed": 39,
+            "failed": 0,
+            "checks": [
+                {
+                    "name": "Source and main table count reconciliation",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Source records missing from staging",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Extra staged records",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Duplicate document reference IDs",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing document reference IDs",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing source resource IDs",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing document status",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Invalid DocumentReference status",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing subject references",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing original FHIR JSON",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Incorrect source resource type",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without identifiers",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Identifiers missing values",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Duplicate identifier positions",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without type codings",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Type codings missing code",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without category codings",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Category codings missing code",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without authors",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Author references missing values",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without context encounters",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Encounter references missing values",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without content records",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing attachment data",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing attachment content type",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Base64 attachment data mismatches",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without format codings",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Format codings missing code",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Documents without meta profiles",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Missing meta profile URLs",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan records in stg_document_reference_identifiers",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan records in stg_document_reference_type_codings",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan records in stg_document_reference_category_codings",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan records in stg_document_reference_authors",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan records in stg_document_reference_contents",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan records in stg_document_reference_context_encounters",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan records in stg_document_reference_meta_profiles",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Orphan format coding records",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                },
+                {
+                    "name": "Original FHIR JSON mismatches",
+                    "status": "PASS",
+                    "actual": 0,
+                    "expected": 0
+                }
+            ]
+        },
+        {
+            "validator": "Provenance Staging Validation",
+            "status": "PASS",
+            "total_checks": 31,
+            "passed": 31,
+            "failed": 0,
+            "checks": [
+                {
+                    "name": "Main Provenance record count mismatch",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Target reference count mismatch",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Agent record count mismatch",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Agent type coding count mismatch",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Meta profile count mismatch",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Duplicate source resource IDs",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Duplicate target positions",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Duplicate agent positions",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Duplicate agent coding positions",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Duplicate meta profile positions",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing source resource IDs",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing recorded timestamps",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing original JSON resources",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing target references",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing agent who references",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing agent who displays",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing onBehalfOf references",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing onBehalfOf displays",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing agent coding systems",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing agent coding codes",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing agent coding displays",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing meta profile URLs",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Targets without parent Provenance",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Agents without parent Provenance",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Codings without parent agent",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Profiles without parent Provenance",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Original Provenance JSON mismatches",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Missing source Provenance records",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Invalid staged resource types",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Unexpected agent role codes",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
+                },
+                {
+                    "name": "Incorrect agent role distribution",
+                    "expected": 0,
+                    "actual": 0,
+                    "status": "PASS"
                 }
             ]
         }
